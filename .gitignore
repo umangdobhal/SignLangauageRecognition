@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Xcode user settings
+xcuserdata/
+*.xcuserstate
+
+# Build results
+build/
+DerivedData/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode generated files
+*.xccheckout
+*.xcscmblueprint
+
+# Local-only docs (kept out of the repo)
+/CLAUDE.md
+/SCHEMA.md
+
+# Local tool settings
+.claude/
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.matplotlib/
+.venv/
+
+# Generated ML artifacts
+notebook/optuna_cnn.db
+*.pkl

@@ -1,0 +1,66 @@
+{
+  "evaluation": {
+    "method": "six-fold leave-one-subject-out",
+    "validation": "next subject in sorted order; excluded from training",
+    "early_stopping_metric": "validation macro F1",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "target_frames": 90,
+    "tracking_handling": "temporal interpolation plus left/right tracking-mask channels"
+  },
+  "dataset": {
+    "windows": 300,
+    "subjects": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05"
+    ],
+    "class_counts": {
+      "Hello": 50,
+      "ThankYou": 50,
+      "Yes": 50,
+      "No": 50,
+      "Help": 50,
+      "Rest": 50
+    },
+    "source_files": [
+      "session_S01_20260821_135029.csv",
+      "session_S02_20260821_140049.csv",
+      "session_S03_20260821_141108.csv",
+      "session_S04_20260821_143723.csv",
+      "session_S05_20260821_144912.csv"
+    ]
+  },
+  "models": {
+    "cnn": {
+      "accuracy_mean": 0.7566666666666667,
+      "accuracy_std": 0.015153535218873157,
+      "macro_f1_mean": 0.7498353844566491,
+      "macro_f1_std": 0.015130188837865361,
+      "representative_seed": 2,
+      "representative_accuracy": 0.76,
+      "representative_macro_f1": 0.7504134883146891
+    },
+    "lstm": {
+      "accuracy_mean": 0.7366666666666667,
+      "accuracy_std": 0.019051586888313595,
+      "macro_f1_mean": 0.7274169977685613,
+      "macro_f1_std": 0.017677187842152796,
+      "representative_seed": 0,
+      "representative_accuracy": 0.7366666666666667,
+      "representative_macro_f1": 0.7273537747086687
+    }
+  },
+  "environment": {
+    "python": "3.12.12",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "torch": "2.9.1",
+    "device": "cpu"
+  }
+}

@@ -1,0 +1,7 @@
+true_label,Hello,ThankYou,Yes,No,Help,Rest
+Hello,48,1,0,0,0,1
+ThankYou,0,49,0,0,0,1
+Yes,0,10,17,13,0,10
+No,0,6,2,32,0,10
+Help,0,7,0,0,35,8
+Rest,0,7,0,1,2,40
